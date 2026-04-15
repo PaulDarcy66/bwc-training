@@ -1,0 +1,47 @@
+Minimalist Personal Brand Color Palettes
+===========================================
+
+Three professional color palettes suitable for a minimalist personal brand (AI Coach / Business Owner).
+
+
+PALETTE 1: Cool & Sophisticated
+--------------------------------
+Base: #F5F5F5 (Off-white / Clean base)
+Primary: #2F3E46 (Deep charcoal)
+Accent: #84A98C (Soft sage green)
+Secondary: #CAD2C5 (Warm gray)
+
+Best for: Professional, tech-forward, calm authority. Works well for coaching/consultancy.
+Use: Off-white backgrounds with charcoal text. Sage green for CTAs and highlights.
+
+
+PALETTE 2: Warm & Approachable
+--------------------------------
+Base: #FFFBF0 (Cream / Unbleached)
+Primary: #4E342E (Chocolate brown)
+Accent: #D4A574 (Warm tan)
+Secondary: #E8D5C4 (Soft beige)
+
+Best for: Warm, trustworthy, accessible. Feels personal without being casual.
+Use: Cream backgrounds with brown text. Tan for accents and secondary elements.
+
+
+PALETTE 3: Modern Minimalist
+--------------------------------
+Base: #FFFFFF (Pure white)
+Primary: #1A1A1A (Near black)
+Accent: #6B5B95 (Deep plum)
+Secondary: #D3D3D3 (Light gray)
+
+Best for: Clean, contemporary, sophisticated. Maximum contrast and clarity.
+Use: White backgrounds with black text. Plum for highlights and emphasis.
+
+
+IMPLEMENTATION NOTES
+--------------------
+- Choose ONE palette for consistency across your brand
+- Use the Base color for page backgrounds
+- Use Primary for body text and main UI elements
+- Use Accent sparingly for buttons, links, emphasis (5-10% of design)
+- Use Secondary for borders, dividers, subtle backgrounds
+- Test contrast ratios for accessibility (aim for WCAG AA minimum)

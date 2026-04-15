@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(export PATH=\"$PATH:/c/Program Files/GitHub CLI\")",
+      "Bash(gh repo:*)",
+      "Bash(export PATH=\"$PATH:/c/Program Files/nodejs\")",
+      "Bash(npm --version)",
+      "Bash(npm install:*)",
+      "Bash(export NETLIFY_AUTH_TOKEN=\"nfp_bqGmia4TBtvs7xoTF69fUwQTSMUxEhMvee66\")",
+      "Bash(\"/c/Users/Paul D'Arcy/AppData/Roaming/npm/netlify\" sites:create --name paul-darcy --account-slug pauldarcy66)",
+      "Bash(\"/c/Users/Paul D'Arcy/AppData/Roaming/npm/netlify\" sites:create --name paul-darcy)",
+      "Bash(\"/c/Users/Paul D'Arcy/AppData/Roaming/npm/netlify\" deploy --prod --dir=.)"
+    ]
+  }
+}
