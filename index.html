@@ -13,17 +13,17 @@
 
     body {
       font-family: Georgia, serif;
-      background-color: #0f2f5e;
-      color: #ffffff;
+      background-color: #F5F5F5;
+      color: #2F3E46;
     }
 
     /* ── Navigation ── */
     nav {
-      background-color: #0a1f3f;
+      background-color: #2F3E46;
       position: sticky;
       top: 0;
       z-index: 100;
-      box-shadow: 0 2px 8px rgba(0,0,0,0.4);
+      box-shadow: 0 2px 8px rgba(0,0,0,0.15);
     }
 
     .nav-inner {
@@ -40,7 +40,7 @@
       font-size: 1.1rem;
       font-weight: bold;
       letter-spacing: 0.05em;
-      color: #ffffff;
+      color: #F5F5F5;
       text-decoration: none;
     }
 
@@ -51,7 +51,7 @@
     }
 
     .nav-links a {
-      color: #c8d8f0;
+      color: #CAD2C5;
       text-decoration: none;
       font-size: 0.95rem;
       letter-spacing: 0.04em;
@@ -59,7 +59,7 @@
     }
 
     .nav-links a:hover {
-      color: #ffffff;
+      color: #84A98C;
     }
 
     /* Hamburger */
@@ -77,7 +77,7 @@
       display: block;
       width: 24px;
       height: 2px;
-      background: #ffffff;
+      background: #F5F5F5;
       border-radius: 2px;
       transition: all 0.3s;
     }
@@ -94,7 +94,7 @@
         top: 60px;
         left: 0;
         right: 0;
-        background-color: #0a1f3f;
+        background-color: #2F3E46;
         padding: 0.5rem 0;
       }
 
@@ -117,13 +117,13 @@
     section h2 {
       font-size: 2rem;
       margin-bottom: 1rem;
-      color: #a8c4e8;
+      color: #2F3E46;
       letter-spacing: 0.04em;
     }
 
     section p {
       line-height: 1.8;
-      color: #d0dff5;
+      color: #2F3E46;
       max-width: 680px;
     }
 
@@ -137,16 +137,35 @@
       font-size: 3rem;
       letter-spacing: 0.05em;
       margin-bottom: 1rem;
+      color: #2F3E46;
     }
 
     #home p {
       font-size: 1.1rem;
+      color: #2F3E46;
+    }
+
+    #home .cta {
+      display: inline-block;
+      margin-top: 2rem;
+      background-color: #84A98C;
+      color: #ffffff;
+      text-decoration: none;
+      padding: 0.75rem 2rem;
+      border-radius: 6px;
+      font-size: 0.95rem;
+      letter-spacing: 0.03em;
+      transition: background-color 0.2s;
+    }
+
+    #home .cta:hover {
+      background-color: #6b9374;
     }
 
     /* Divider */
     .divider {
       border: none;
-      border-top: 1px solid #1e3a6e;
+      border-top: 1px solid #CAD2C5;
       max-width: 960px;
       margin: 0 auto;
     }
@@ -160,20 +179,21 @@
     }
 
     .card {
-      background-color: #1a3a6e;
+      background-color: #CAD2C5;
       border-radius: 8px;
       padding: 1.5rem;
     }
 
     .card h3 {
       font-size: 1rem;
-      color: #a8c4e8;
+      color: #2F3E46;
       margin-bottom: 0.5rem;
+      font-weight: bold;
     }
 
     .card p {
       font-size: 0.9rem;
-      color: #c0d4ee;
+      color: #2F3E46;
     }
 
     /* Contact form */
@@ -186,11 +206,11 @@
     }
 
     form input, form textarea {
-      background-color: #1a3a6e;
-      border: 1px solid #2a4a7e;
+      background-color: #ffffff;
+      border: 1px solid #CAD2C5;
       border-radius: 6px;
       padding: 0.75rem 1rem;
-      color: #ffffff;
+      color: #2F3E46;
       font-family: Georgia, serif;
       font-size: 0.95rem;
       outline: none;
@@ -198,11 +218,11 @@
     }
 
     form input:focus, form textarea:focus {
-      border-color: #5a8ec8;
+      border-color: #84A98C;
     }
 
     form input::placeholder, form textarea::placeholder {
-      color: #6080a8;
+      color: #9aada8;
     }
 
     form textarea {
@@ -212,7 +232,7 @@
 
     form button {
       align-self: flex-start;
-      background-color: #2a5aaa;
+      background-color: #84A98C;
       color: #ffffff;
       border: none;
       border-radius: 6px;
@@ -224,14 +244,15 @@
     }
 
     form button:hover {
-      background-color: #3a6abb;
+      background-color: #6b9374;
     }
 
     footer {
       text-align: center;
       padding: 2rem;
       font-size: 0.8rem;
-      color: #4a6a9a;
+      color: #9aada8;
+      border-top: 1px solid #CAD2C5;
     }
   </style>
 </head>
@@ -254,7 +275,8 @@
   <!-- Home -->
   <section id="home">
     <h1>Paul D'Arcy</h1>
-    <p>AI training and consultancy for SMBs. Aviation safety and compliance expertise for the UK defence and civil sectors. Helping people and organisations work smarter.</p>
+    <p>Practical AI coaching for small and medium businesses. Hands-on training that helps your team work smarter, without the jargon or the hype.</p>
+    <a href="#contact" class="cta">Get in touch</a>
   </section>
 
   <hr class="divider">
@@ -309,7 +331,7 @@
 
     function handleSubmit(e) {
       e.preventDefault();
-      e.target.innerHTML = '<p style="color:#a8c4e8;">Thanks — message received. I\'ll be in touch shortly.</p>';
+      e.target.innerHTML = '<p style="color:#84A98C;">Thanks — message received. I\'ll be in touch shortly.</p>';
     }
 
     // Close menu on outside click
